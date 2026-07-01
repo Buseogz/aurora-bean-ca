@@ -1,0 +1,280 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #2d1a14;
+  background: #f4e7dc;
+}
+
+a {
+  color: inherit;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #3b211b;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 8%;
+}
+
+.logo {
+  font-weight: 900;
+  font-size: 23px;
+  text-decoration: none;
+  letter-spacing: .5px;
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+  font-weight: 700;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+.nav-button,
+.primary-btn,
+.secondary-btn {
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 800;
+}
+
+.nav-button {
+  background: #ead6c8;
+  color: #3b211b;
+  padding: 13px 28px;
+}
+
+.hero {
+  min-height: 720px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(rgba(30, 16, 12, .65), rgba(30, 16, 12, .65)),
+    url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1800&auto=format&fit=crop") center/cover;
+  color: white;
+  padding: 80px 8%;
+}
+
+.hero-content {
+  max-width: 820px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 800;
+  color: #b9855a;
+  margin-bottom: 14px;
+}
+
+.hero h1,
+.page-hero h1 {
+  font-size: clamp(42px, 7vw, 82px);
+  line-height: 1.05;
+  margin: 0 0 24px;
+}
+
+.hero p {
+  font-size: 22px;
+  line-height: 1.55;
+  max-width: 700px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.primary-btn {
+  background: #d5a373;
+  color: #2d1a14;
+  padding: 16px 32px;
+}
+
+.secondary-btn {
+  border: 2px solid #ead6c8;
+  color: #fff;
+  padding: 14px 28px;
+}
+
+.section {
+  padding: 90px 8%;
+}
+
+.light {
+  background: #fff8f2;
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 50px;
+  align-items: start;
+}
+
+h2 {
+  font-size: clamp(34px, 4vw, 56px);
+  margin: 0 0 24px;
+}
+
+.section p {
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+.feature-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.feature-cards article,
+.product-card,
+.contact-box {
+  background: white;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 18px 40px rgba(59, 33, 27, .12);
+}
+
+.feature-cards span {
+  font-size: 34px;
+}
+
+.section-title {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 45px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.product-grid.four {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.product-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.product-card h3 {
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+
+.product-card strong {
+  font-size: 22px;
+  color: #7a422b;
+}
+
+.cta {
+  text-align: center;
+  background: #3b211b;
+  color: white;
+  padding: 80px 8%;
+}
+
+.cta p {
+  font-size: 20px;
+  margin-bottom: 28px;
+}
+
+.page-hero {
+  background: #ead6c8;
+  text-align: center;
+  padding: 100px 8% 80px;
+}
+
+.page-hero p {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.split img {
+  width: 100%;
+  border-radius: 22px;
+  box-shadow: 0 20px 50px rgba(59, 33, 27, .2);
+}
+
+.contact-card {
+  display: flex;
+  justify-content: center;
+}
+
+.contact-box {
+  max-width: 720px;
+  width: 100%;
+}
+
+footer {
+  background: #24110d;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 55px 8%;
+}
+
+footer p {
+  margin: 8px 0;
+}
+
+@media (max-width: 900px) {
+  .site-header {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .intro-grid,
+  .feature-cards,
+  .product-grid,
+  .product-grid.four,
+  .split {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 620px;
+    padding: 60px 6%;
+  }
+
+  footer {
+    flex-direction: column;
+  }
+}
